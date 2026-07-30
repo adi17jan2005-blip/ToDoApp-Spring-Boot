@@ -6,7 +6,7 @@ A simple and clean **To-Do List Web Application** built using **Spring Boot** an
 
 ##  Features
 
-*  Add new tasks
+*  Addition of any new tasks
 *  Update existing tasks
 *  Delete tasks
 *  View all tasks
